@@ -1,0 +1,6 @@
+{
+  "name": "Alas de la Canasta",
+  "description": "Juego de baloncesto estilo anime inspirado en Attack on Titan con física 2D, propulsión de cables y bloqueo de titanes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
